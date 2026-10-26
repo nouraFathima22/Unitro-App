@@ -1,0 +1,65 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "email": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "lastLogin": { "type": "string" }
+      },
+      "required": ["uid", "email"]
+    },
+    "users/{userId}/files": {
+      "title": "User Files",
+      "description": "Files and reports generated or stored by the user",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "type": { "type": "string" },
+        "category": { "type": "string" },
+        "size": { "type": "string" },
+        "bytes": { "type": "number" },
+        "date": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" },
+        "storagePath": { "type": "string" },
+        "downloadUrl": { "type": "string" },
+        "ownerUid": { "type": "string" },
+        "chatId": { "type": "string" },
+        "starred": { "type": "boolean" }
+      },
+      "required": ["name", "ownerUid", "createdAt"]
+    },
+    "users/{userId}/chats": {
+      "title": "User Chats",
+      "description": "Saved AI conversations and report generation sessions",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "ownerUid": { "type": "string" },
+        "messages": { "type": "array" },
+        "linkedFileIds": { "type": "array", "items": { "type": "string" } },
+        "linkedFiles": { "type": "array" }
+      },
+      "required": ["id", "title", "ownerUid", "createdAt"]
+    },
+    "users/{userId}/settings": {
+      "title": "User Settings",
+      "description": "User preferences and favorites",
+      "type": "object",
+      "properties": {
+        "themeMode": { "type": "string" },
+        "favoriteToolIds": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "UNITRO",
+  "description": "UNITRO — Everything in One Utility. All-in-one Android utility application with PDF Tools, Compressor, Archive Tools, Image Converters, and Gemini AI Workspace.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

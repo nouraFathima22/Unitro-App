@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="borderGrad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="50%" stop-color="#d946ef" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="archGrad512" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#db2777" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+    <filter id="starGlow512" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="14" result="blur1" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="#090514" />
+  <rect x="14" y="14" width="484" height="484" rx="98" fill="none" stroke="url(#borderGrad512)" stroke-width="12" stroke-opacity="0.9" />
+  
+  <!-- Horizon Arch -->
+  <path d="M 140 370 C 190 260 322 260 372 370 C 330 300 182 300 140 370 Z" fill="url(#archGrad512)" />
+  
+  <!-- 4-point Diamond Star Sparkle -->
+  <path d="M 256 140 C 256 182 268 214 300 214 C 268 214 256 246 256 288 C 256 246 244 214 212 214 C 244 214 256 182 256 140 Z" fill="#ffffff" filter="url(#starGlow512)" />
+</svg>
